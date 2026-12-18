@@ -1,0 +1,94 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>د ابن سینا فارمسي امارتي شرکت</title>
+
+    <link rel="stylesheet" href="{% static 'home.css' %}">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <!-- Company Logo -->
+            <a href="#home" class="nav-logo">
+                <img src="{% static 'images/apsoc.jfif' %}" alt="د شرکت لوګو">
+            </a>
+
+            <!-- Navigation -->
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="#home">کورپاڼه</a></li>
+
+                <li><a href="#about">زموږ په اړه</a></li>
+
+                <li><a href="#services">زموږ خدمتونه</a></li>
+
+                <li><a href="#news">خبرونه</a></li>
+
+            </ul>
+
+            <!-- Contact -->
+            <a href="#contact" class="nav-contact">
+                اړیکه ونیسئ
+            </a>
+
+            <!-- Mobile Menu -->
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="hero-subtitle">
+                    د افغانستان اسلامي امارت
+                </span>
+
+                <h1>
+                    د ابن سینا فارمسي امارتي شرکت
+                </h1>
+
+                <p>
+                    د باکیفیته درملو تولید، عرضه او روغتیايي خدمتونو
+                    وړاندې کول د هېوادوالو لپاره.
+                </p>
+
+            </div>
+
+            <!-- Company Photo -->
+            <div class="hero-image">
+
+                <img src="{% static 'images/apsoc.jfif' %}"
+                     alt="د ابن سینا فارمسي امارتي شرکت">
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="{% static 'home.js' %}"></script>
+
+</body>
+</html>
